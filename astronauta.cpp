@@ -310,7 +310,7 @@ void listar_voos()
                 {
                     if (lista_astronauta[j].cpf == cpf)
                     {
-                        cout << lista_astronauta[j].nome << "\n";
+                        cout << lista_astronauta[j].cpf << " " << lista_astronauta[j].nome << "\n";
                     }
                 }
             }
@@ -329,7 +329,7 @@ void listar_voos()
                 {
                     if (lista_astronauta[j].cpf == cpf)
                     {
-                        cout << lista_astronauta[j].nome << "\n";
+                        cout << lista_astronauta[j].cpf << " " << lista_astronauta[j].nome << "\n";
                     }
                 }
             }
@@ -348,7 +348,7 @@ void listar_voos()
                 {
                     if (lista_astronauta[j].cpf == cpf)
                     {
-                        cout << lista_astronauta[j].nome << "\n";
+                        cout << lista_astronauta[j].cpf << " " << lista_astronauta[j].nome << "\n";
                     }
                 }
             }
@@ -367,7 +367,7 @@ void listar_voos()
                 {
                     if (lista_astronauta[j].cpf == cpf)
                     {
-                        cout << lista_astronauta[j].nome << "\n";
+                        cout << lista_astronauta[j].cpf << " " << lista_astronauta[j].nome << "\n";
                     }
                 }
             }
